@@ -101,19 +101,6 @@ npm run build
 
 ---
 
-## 📸 Preview
-
-### Desktop
-![Preview](screenshots/preview_light_mode.png)
-
-### Dark Mode
-![Dark Mode](screenshots/preview_dark_mode.png)
-
-### Mobile View
-![Mobile](screenshots/mobile_preview.png)
-
----
-
 ## 👤 Author
 
 Aniket Roy
